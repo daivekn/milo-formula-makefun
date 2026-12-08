@@ -1,5 +1,7 @@
 // Scene-Locked: The Milo Animation Formula
 // Writes the judged formula text to /output/entry.txt (Node 22, stdlib only).
+// The formula locks Milo's design, the rain/lantern sound stems, and the
+// teal-and-amber look verbatim across all six scenes.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
